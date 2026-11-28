@@ -64,8 +64,6 @@ cv:
         summary: "A student-led cybersecurity organization dedicated to competitive cyber defense, community education, and engagement with cybersecurity professionals."
         highlights:
           - "Compete in CyberPatriot, developing practical skills in system hardening, vulnerability assessment, network security, and digital forensics."
-          - "Promote cybersecurity awareness through community outreach and educational activities at city fairs and senior living communities."
-          - "Educate community members on online safety, digital privacy, phishing prevention, and emerging cyber threats through in-person lectures."
           - "Co-host Fireside Chats with cybersecurity researchers, industry practitioners, and policymakers to explore emerging technologies and their broader societal implications."
 
       - company: MIT Beaver Works Summer Institute (BWSI)
@@ -99,7 +97,19 @@ cv:
         awarder: North Coast Section
         url: https://www.cifncs.org/
         summary: "Won the 2025 NCS Division I Soccer Championship as a member of the Head-Royce School varsity boys' soccer team."
-        
+
+    Community Service:
+      - company: Next Gen Cyber Club
+        position: Cybersecurity Education and Outreach Volunteer
+        start_date: "2025-08"
+        end_date: present
+        location: San Francisco Bay Area, CA
+        highlights:
+          - Promote cybersecurity awareness through local community fairs and senior living facilities.
+          - Educate community members about phishing, online fraud, and personal digital security.
+          - Translate complex cybersecurity concepts into accessible, practical guidance for nontechnical audiences.
+          - Collaborate with fellow club members to expand cybersecurity education within local communities.
+          
     Technical Skills:
       - label: Programming Languages
         details: Python, Java, JavaScript, SQL

@@ -17,6 +17,7 @@ cv:
         position: Cybersecurity Competitor
         start_date: "2026-08"
         end_date: present
+        url: https://www.uscyberpatriot.org/
         summary: "National Youth Cyber Defense Competition organized by the Air & Space Forces Association."
         highlights:
           - Perform vulnerability assessments and system hardening across different Windows and Linux environments.
@@ -59,6 +60,7 @@ cv:
         position: Member and Cybersecurity Competitor
         start_date: "2025-08"
         end_date: present
+        url: https://www.nextgencyberclub.org/
         summary: "A student-led cybersecurity organization dedicated to competitive cyber defense, community education, and engagement with cybersecurity professionals."
         highlights:
           - "Compete in CyberPatriot, developing practical skills in system hardening, vulnerability assessment, network security, and digital forensics."

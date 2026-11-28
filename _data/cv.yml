@@ -100,6 +100,27 @@ cv:
         url: https://www.cifncs.org/
         summary: "Won the 2025 NCS Division I Soccer Championship as a member of the Head-Royce School varsity boys' soccer team."
         
+    Technical Skills:
+      - label: Programming Languages
+        details: Python, Java, JavaScript, SQL
+
+      - label: Scripting and Command-Line Interfaces
+        details: PowerShell, Bash, Windows Command Prompt
+
+      - label: Cybersecurity
+        details: System hardening, vulnerability assessment, digital forensics, penetration testing, cryptography, side-channel analysis, OSINT, red teaming, blue teaming
+
+      - label: Operating Systems
+        details: Windows, Windows Server, Ubuntu, Kali Linux
+
+      - label: Networking
+        details: TCP/IP, IPv4/IPv6, DNS, network traffic analysis, firewall configuration
+
+      - label: Cybersecurity Tools
+        details: Wireshark, Burp Suite, Nmap, Metasploit, John the Ripper, Hashcat, Ghidra
+
+      - label: Development and Infrastructure
+        details: Git, GitHub, Docker, VMware
           
     Certificates:
       - name: Introduction to Computer Programming

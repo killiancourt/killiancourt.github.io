@@ -1,0 +1,36 @@
+{% comment %}
+  Unified certificates entry renderer for both formats
+{% endcomment %}
+
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for entry in entries %}
+    <li class="list-group-item">
+      {% if entry.icon %}
+        <i class="{{ entry.icon }}"></i>
+      {% endif %}
+      {% if entry.url %}
+        <strong
+          ><a href="{{ entry.url }}" target="_blank">{{ entry.name }}</a></strong
+        >
+      {% else %}
+        <strong>{{ entry.name }}</strong>
+      {% endif %}
+
+      {% if entry.issuer %}
+        - <em>{{ entry.issuer }}</em>
+      {% endif %}
+
+      {% if entry.date %}
+        {% assign cert_date = entry.date | append: '' | strip %}
+        {% assign date_length = cert_date | size %}
+        {% if date_length == 7 %}
+          ({{ cert_date | append: '-01' | date: '%b %Y' }})
+        {% elsif date_length == 10 %}
+          ({{ cert_date | date: '%b %Y' }})
+        {% else %}
+          ({{ cert_date }})
+        {% endif %}
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

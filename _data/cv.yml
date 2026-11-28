@@ -27,7 +27,7 @@ cv:
       
       - company: Zero Day Journal
         position: Founder and Technical Writer
-        start_date: "2025-01"
+        start_date: "2025-10"
         end_date: present
         summary: "An independent cybersecurity blog exploring technical research, emerging threats, and the broader implications of cybersecurity."
         highlights:
@@ -48,7 +48,7 @@ cv:
       - company: Head-Royce Cybersecurity Club
         position: Founder and President
         location: Oakland, California
-        start_date: "2024-09"
+        start_date: "2025-08"
         end_date: present
         summary: "Founded a student-led organization dedicated to promoting cybersecurity education and hands-on technical exploration."
         highlights:
@@ -58,7 +58,7 @@ cv:
 
       - company: Next Gen Cyber Club
         position: Member and Cybersecurity Competitor
-        start_date: "2025-08"
+        start_date: "2026-08"
         end_date: present
         url: https://www.nextgencyberclub.org/
         summary: "A student-led cybersecurity organization dedicated to competitive cyber defense, community education, and engagement with cybersecurity professionals."
@@ -69,8 +69,8 @@ cv:
       - company: MIT Beaver Works Summer Institute (BWSI)
         position: Cyber Operations Program Participant
         location: Boston, Massachusetts
-        start_date: "2025-07"
-        end_date: "2025-08"
+        start_date: "2026-07"
+        end_date: "2026-08"
         url: https://bwsi.mit.edu/bwsi-programs-2/cyber-operations/
         summary: "Selected to participate in a four-week intensive cybersecurity program focused on offensive and defensive cyber operations through hands-on laboratories and technical challenges."
         highlights:
@@ -101,7 +101,7 @@ cv:
     Community Service:
       - company: Next Gen Cyber Club
         position: Cybersecurity Education and Outreach Volunteer
-        start_date: "2025-08"
+        start_date: "2026-08"
         end_date: present
         location: San Francisco Bay Area, CA
         highlights:

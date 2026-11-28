@@ -65,6 +65,20 @@ cv:
           - "Promote cybersecurity awareness through community outreach and educational activities at city fairs and senior living communities."
           - "Educate community members on online safety, digital privacy, phishing prevention, and emerging cyber threats through in-person lectures."
           - "Co-host Fireside Chats with cybersecurity researchers, industry practitioners, and policymakers to explore emerging technologies and their broader societal implications."
+
+      - company: MIT Beaver Works Summer Institute (BWSI)
+        position: Cyber Operations Program Participant
+        start_date: "2025-07"
+        end_date: "2025-08"
+        url: https://bwsi.mit.edu/bwsi-programs-2/cyber-operations/
+        summary: "Selected to participate in a four-week intensive cybersecurity program focused on offensive and defensive cyber operations through hands-on laboratories and technical challenges."
+        highlights:
+          - "Developed practical cybersecurity skills in network defense, system administration, cyber threat intelligence, and vulnerability analysis."
+          - "Explored offensive security techniques, applied cryptography, software reverse engineering, and malware analysis."
+          - "Investigated hardware security vulnerabilities using Differential Power Analysis (DPA) and Correlation Power Analysis (CPA)."
+          - "Developed Python programs to analyze power consumption traces and successfully recover an AES-128 encryption key."
+          - "Explored cybersecurity challenges in nontraditional computing environments, including satellite systems."
+          - "Applied multidisciplinary cybersecurity knowledge and problem-solving skills in a week-long capstone challenge."
           
     Awards:
       - title: "CyberPatriot XIX (2026-2027) – Platinum Tier"

@@ -18,7 +18,7 @@ cv:
         start_date: "2026-08"
         end_date: present
         url: https://www.uscyberpatriot.org/
-        summary: "National Youth Cyber Defense Competition organized by the Air & Space Forces Association."
+        summary: "Compete in the National Youth Cyber Defense Competition organized by the Air & Space Forces Association with fellow Next Gen Cyber Club members"
         highlights:
           - Perform vulnerability assessments and system hardening across different Windows and Linux environments.
           - Investigate security incidents through digital forensics and log analysis.
@@ -39,7 +39,7 @@ cv:
         position: Co-Founder and Interview Host
         start_date: "2026-07"
         end_date: present
-        summary: "An interview series exploring cybersecurity through conversations with academic researchers, industry practitioners, and policymakers."
+        summary: "A student-led interview initiative co-founded with fellow Next Gen Cyber Club members, exploring cybersecurity, emerging technologies, and their societal implications."
         highlights:
           - Research emerging cybersecurity topics and prepare interview questions.
           - Engage cybersecurity experts in discussions about technology, security, and society.
@@ -56,16 +56,6 @@ cv:
           - Design hands-on labs involving cryptography, network security, vulnerability analysis, and digital forensics.
           - Foster a collaborative learning environment for 30+ students interested in cybersecurity.
 
-      - company: Next Gen Cyber Club
-        position: Member and Cybersecurity Competitor
-        start_date: "2026-08"
-        end_date: present
-        url: https://www.nextgencyberclub.org/
-        summary: "A student-led cybersecurity organization dedicated to competitive cyber defense, community education, and engagement with cybersecurity professionals."
-        highlights:
-          - "Compete in CyberPatriot, developing practical skills in system hardening, vulnerability assessment, network security, and digital forensics."
-          - "Co-host Fireside Chats with cybersecurity researchers, industry practitioners, and policymakers to explore emerging technologies and their broader societal implications."
-
       - company: MIT Beaver Works Summer Institute (BWSI)
         position: Cyber Operations Program Participant
         location: Boston, Massachusetts
@@ -80,6 +70,17 @@ cv:
           - "Developed Python programs to analyze power consumption traces and successfully recover an AES-128 encryption key."
           - "Explored cybersecurity challenges in nontraditional computing environments, including satellite systems."
           - "Applied multidisciplinary cybersecurity knowledge and problem-solving skills in a week-long capstone challenge."
+
+      - company: CyberPatriot Summer Training Camp – Next Gen Cyber Club
+        position: Cybersecurity Teaching Assistant
+        summary: A two-week summer training camp designed to prepare students for the CyberPatriot competition.
+        start_date: "2026-08"
+        end_date: "2026-08"
+        highlights:
+          - Assisted instructors in delivering hands-on cybersecurity training.
+          - Guided students through system hardening, vulnerability identification, and security configuration exercises.
+          - Helped participants troubleshoot technical challenges and develop systematic problem-solving skills.
+          - Supported students in preparing for competitive cyber defense challenges.
           
     Awards:
       - title: "CyberPatriot XIX (2026-2027) – Platinum Tier"

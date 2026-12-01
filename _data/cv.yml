@@ -81,6 +81,18 @@ cv:
           - Guided students through system hardening, vulnerability identification, and security configuration exercises.
           - Helped participants troubleshoot technical challenges and develop systematic problem-solving skills.
           - Supported students in preparing for competitive cyber defense challenges.
+   
+      - company: Las Positas College
+        position: Bay Area Cyber League Cyber Camp Participant
+        date: "2026-06"
+        location: Livermore, California
+        url: https://baycyber.net/
+        summary: A three-week cybersecurity summer camp focused on ethical hacking, penetration testing, and hands-on Capture the Flag challenges.
+        highlights:
+          - Conducted reconnaissance and vulnerability assessments in simulated computing environments.
+          - Explored web application vulnerabilities, including SQL injection and command injection.
+          - Applied cryptographic analysis, digital forensics, and network traffic analysis to solve cybersecurity challenges.
+          - Developed practical penetration testing skills through hands-on labs and team-based Capture the Flag exercises.
           
     Awards:
       - title: "CyberPatriot XIX (2026-2027) – Platinum Tier"

@@ -18,7 +18,7 @@ cv:
         start_date: "2026-08"
         end_date: present
         url: https://www.uscyberpatriot.org/
-        summary: "Compete in the National Youth Cyber Defense Competition organized by the Air & Space Forces Association with fellow Next Gen Cyber Club members"
+        summary: "Compete in the National Youth Cyber Defense Competition organized by the Air & Space Forces Association with fellow NextGen Cyber Club members"
         highlights:
           - Perform vulnerability assessments and system hardening across different Windows and Linux environments.
           - Investigate security incidents through digital forensics and log analysis.
@@ -39,7 +39,7 @@ cv:
         position: Co-Founder and Interview Host
         start_date: "2026-07"
         end_date: present
-        summary: "A student-led interview initiative co-founded with fellow Next Gen Cyber Club members, exploring cybersecurity, emerging technologies, and their societal implications."
+        summary: "A student-led interview initiative co-founded with fellow NextGen Cyber Club members, exploring cybersecurity, emerging technologies, and their societal implications."
         highlights:
           - Research emerging cybersecurity topics and prepare interview questions.
           - Engage cybersecurity experts in discussions about technology, security, and society.
@@ -71,7 +71,7 @@ cv:
           - "Explored cybersecurity challenges in nontraditional computing environments, including satellite systems."
           - "Applied multidisciplinary cybersecurity knowledge and problem-solving skills in a week-long capstone challenge."
 
-      - company: CyberPatriot Summer Training Camp – Next Gen Cyber Club
+      - company: CyberPatriot Summer Training Camp – NextGen Cyber Club
         position: Cybersecurity Teaching Assistant
         summary: A two-week summer training camp designed to prepare students for the CyberPatriot competition.
         start_date: "2026-08"
@@ -112,7 +112,7 @@ cv:
         summary: "Won the 2025 NCS Division I Soccer Championship as a member of the Head-Royce School varsity boys' soccer team."
 
     Community Service:
-      - company: Next Gen Cyber Club
+      - company: NextGen Cyber Club
         position: Cybersecurity Education and Outreach Volunteer
         start_date: "2026-08"
         end_date: present

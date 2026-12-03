@@ -20,12 +20,13 @@ category_label: "AI Security"
 image: /assets/img/fireside/guest01.jpg
 youtube_id: "RUc9yNR8Jg4"
 
-summary: "Examining the intersection of cybersecurity, geopolitics, critical infrastructure, and national security strategy."
+summary: "Exploring the evolving threats posed by deepfakes, AI-powered detection techniques, and defensive strategies for maintaining digital trust."
 
 tags:
-  - National Security
-  - Cyber Policy
-  - Geopolitics
+  - Deepfakes
+  - Artificial Intelligence
+  - Threat Detection
+  - Digital Trust
 
 guest_website: "https://example.com"
 host: "[Host Name]"

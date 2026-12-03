@@ -2,6 +2,38 @@
 layout: page
 ---
 
+<style>
+  .episode-speakers {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2rem;
+    row-gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .episode-speaker {
+    flex: 1 1 200px;
+    min-width: 0;
+  }
+
+  .episode-speaker h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .episode-affiliation {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .episode-speaker-link {
+    font-size: 0.85rem;
+  }
+</style>
+
 <p class="text-muted">
   <a href="{{ '/fireside/' | relative_url }}">
     &larr; All Fireside Chats
@@ -25,36 +57,85 @@ layout: page
     <img
       src="{{ page.image | relative_url }}"
       class="img-fluid rounded"
-      alt="Portrait of {{ page.guest | escape }}">
+      alt="{{ page.title | escape }} - Fireside Chat">
 
   </div>
 
   <div class="col-md-9 col-sm-8">
 
-    <h2>{{ page.guest }}</h2>
+    {% if page.speakers and page.speakers.size > 0 %}
 
-    <p class="text-muted">
-      {{ page.position }}<br>
-      {{ page.organization }}
-    </p>
+      <h2>
+        {% if page.speakers.size == 1 %}
+          Guest Speaker
+        {% else %}
+          Guest Speakers
+        {% endif %}
+      </h2>
 
-    <p>{{ page.summary }}</p>
+      <div class="episode-speakers">
 
-    {% if page.guest_website %}
+        {% for speaker in page.speakers %}
 
-      <a href="{{ page.guest_website }}"
-         target="_blank"
-         rel="noopener noreferrer">
-        Professional Website &rarr;
-      </a>
+          <div class="episode-speaker">
+
+            <h3>{{ speaker.name }}</h3>
+
+            <div class="episode-affiliation">
+
+              {% if speaker.position and speaker.position != "" %}
+                {{ speaker.position }}<br>
+              {% endif %}
+
+              {{ speaker.organization }}
+
+            </div>
+
+            {% if speaker.website and speaker.website != "" %}
+
+              <a href="{{ speaker.website }}"
+                 class="episode-speaker-link"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Professional Website &rarr;
+              </a>
+
+            {% endif %}
+
+          </div>
+
+        {% endfor %}
+
+      </div>
+
+    {% else %}
+
+      <h2>{{ page.guest }}</h2>
+
+      <p class="text-muted">
+        {{ page.position }}<br>
+        {{ page.organization }}
+      </p>
+
+      {% if page.guest_website and page.guest_website != "" %}
+
+        <a href="{{ page.guest_website }}"
+           target="_blank"
+           rel="noopener noreferrer">
+          Professional Website &rarr;
+        </a>
+
+      {% endif %}
 
     {% endif %}
+
+    <p>{{ page.summary }}</p>
 
   </div>
 
 </div>
 
-{% if page.youtube_id %}
+{% if page.youtube_id and page.youtube_id != "" %}
 
 <h2>Watch the Conversation</h2>
 
@@ -90,7 +171,9 @@ layout: page
 <hr>
 
 <p class="text-muted">
-  Hosted by {{ page.host }}<br>
+  {% if page.host and page.host != "" %}
+    Hosted by {{ page.host }}<br>
+  {% endif %}
   Interview date: {{ page.date | date: "%B %d, %Y" }}
 </p>
 

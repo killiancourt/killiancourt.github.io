@@ -5,7 +5,7 @@ permalink: /fireside/episode-01/
 episode: "01"
 date: 2026-11-26
 
-guest: "Suresh Krishna"
+guest: "Suresh Krishna/Sneha Rangari"
 position: "Deepfake and AI Security Expert"
 organization: "Visa Inc"
 

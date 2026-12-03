@@ -1,6 +1,6 @@
 ---
 layout: fireside
-title: "Cybersecurity as a National Security Priority"
+title: Deepfakes in the Age of AI: Challenges and Countermeasures
 permalink: /fireside/episode-01/
 episode: "01"
 date: 2026-11-26

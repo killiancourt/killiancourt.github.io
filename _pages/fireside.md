@@ -47,11 +47,25 @@ nav_order: 2
     margin-bottom: 0.2rem;
   }
 
-  .fireside-affiliation {
-    font-size: 0.9rem;
-    color: var(--global-text-color-light);
-    margin-bottom: 1rem;
-  }
+.fireside-affiliation {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.fireside-speakers {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 2rem;
+  row-gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.fireside-speaker {
+  flex: 1 1 200px;
+  min-width: 0;
+}
 
   .fireside-summary {
     font-size: 0.95rem;
@@ -196,6 +210,37 @@ nav_order: 2
 
       </h2>
 
+<div class="fireside-speakers">
+
+  {% if interview.speakers and interview.speakers.size > 0 %}
+
+    {% for speaker in interview.speakers %}
+
+      <div class="fireside-speaker">
+
+        <div class="fireside-guest">
+          {{ speaker.name }}
+        </div>
+
+        <div class="fireside-affiliation">
+
+          {% if speaker.position %}
+            {{ speaker.position }}
+            <br>
+          {% endif %}
+
+          {{ speaker.organization }}
+
+        </div>
+
+      </div>
+
+    {% endfor %}
+
+  {% else %}
+
+    <div class="fireside-speaker">
+
       <div class="fireside-guest">
         {{ interview.guest }}
       </div>
@@ -205,6 +250,12 @@ nav_order: 2
         <br>
         {{ interview.organization }}
       </div>
+
+    </div>
+
+  {% endif %}
+
+</div>
 
       <p class="fireside-summary">
         {{ interview.summary }}

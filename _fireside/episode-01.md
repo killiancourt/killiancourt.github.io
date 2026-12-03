@@ -49,20 +49,10 @@ the topic is important.
 - Topic 2
 - Topic 3
 
-## Memorable Insight
-
-> Insert a verified quotation from the interview.
-
-— Guest Name
-
 ## My Reflections
 
 Describe what you learned from the conversation,
 how it influenced your understanding of cybersecurity,
 and what you would like to investigate further.
 
-## Related Resources
 
-- Guest's professional website
-- Relevant publications
-- Related research

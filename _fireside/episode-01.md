@@ -28,8 +28,8 @@ tags:
   - Threat Detection
   - Digital Trust
 
-guest_website: "https://example.com"
-host: "[Host Name]"
+#guest_website: "https://example.com"
+host: "NextGen Cyber Club"
 ---
 
 ## About the Guest

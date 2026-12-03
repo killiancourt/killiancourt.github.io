@@ -182,7 +182,7 @@ nav_order: 2
 
         <img
           src="{{ interview.image | relative_url }}"
-          alt="Portrait of {{ interview.guest | escape }}"
+          alt="{{ interview.title | escape }} - Fireside Chat"
           class="fireside-portrait"
           loading="lazy">
 

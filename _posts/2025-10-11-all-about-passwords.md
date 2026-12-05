@@ -306,20 +306,19 @@ In today's digital world, passwords are the keys to our personal information. Ye
 
 Strong password practices include:
 
-- Prioritizing password length.
-- Using randomly generated passwords or long, unpredictable passphrases.
-- Avoiding sequential numbers and letters.
-- Avoiding predictable words and personal information.
-- Using a unique password for every account.
+- Prioritizing password length. Minimum length of a password should be 8 characters. Although the ideal length of a password is to be at least 12 characters long.
+- Using randomly generated passwords or long, unpredictable passphrases. Usage of all characters (e.g. Lower/upper case, special characters, numbers).
+- Don’t use sequential numbers or letters.
+- Avoid using personal information (e.g. pets name, favorite hobbies, etc).
+
+Other best practices include:
+
+- Use a different password for every website or application that requires login credentials
+- Frequently change passwords
 - Changing passwords when they are suspected or known to be compromised.
+- Although uppercase letters, lowercase letters, numbers, and special characters can increase the number of possible combinations, predictable substitutions do not necessarily make a password secure.
 
-Although uppercase letters, lowercase letters, numbers, and special characters can increase the number of possible combinations, predictable substitutions do not necessarily make a password secure.
-
-Length, randomness, and uniqueness are particularly important.
-
-For example, a randomly generated password may be more resistant to guessing than a familiar word with predictable character substitutions.
-
-Passwords should never be reused simply because they appear sufficiently complicated.
+Length, randomness, and uniqueness are particularly important. For example, a randomly generated password may be more resistant to guessing than a familiar word with predictable character substitutions. Passwords should never be reused simply because they appear sufficiently complicated.
 
 ## 10. Password Managers
 

@@ -91,9 +91,7 @@ Threat actors may use password cracking to gain unauthorized access to accounts,
 
 Password cracking can involve manual guessing, automated techniques, and specialized software. These tools are commonly referred to as password crackers.
 
-One example is John the Ripper, an open-source password auditing tool used by cybersecurity professionals to evaluate password strength in authorized environments.
-
-As technology progresses, machine learning and artificial intelligence are also being explored as ways to improve password prediction.
+Although that may sound tedious, humans have evolved tools to automate this process. Hence, why it is so dangerous to use and repeat common and easy passwords. With the evolution of AI, this process is getting easier and easier.
 
 ### Online vs. Offline Password Attacks
 

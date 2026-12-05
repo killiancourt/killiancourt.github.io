@@ -41,7 +41,7 @@ First, we need to look at the most common passwords to see why they are so popul
 
 These passwords demonstrate a common problem in cybersecurity: people frequently prioritize convenience over security.
 
-### Why Do People Use Weak Passwords?
+##2 Why Do People Use Weak Passwords?
 
 You probably realized it already, but all these passwords share the same quality in that they are all very memorable. For most people, they think using a different password for every application is irksome. And the thought of installing a password manager is bothersome.
 

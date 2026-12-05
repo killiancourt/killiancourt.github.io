@@ -299,9 +299,7 @@ A survey illustrated in my original article reported the following results:
 </figure>
 
 
-According to these figures, 65% of respondents reused passwords across at least some of their accounts.
-
-The original article did not identify the survey's sample size or methodology, so these figures should be interpreted as illustrative rather than representative of all users.
+Google, in partnership with Harris Poll, surveyed a nationally representative sample of 3000 adults (ages 16-50+) living in the U.S. to understand their beliefs and behaviors around online security. According to these figures, 65% of respondents reused passwords across at least some of their accounts.
 
 Password reuse creates a chain reaction. Even if a user creates a strong password, reusing it across multiple services increases the consequences of a single data breach.
 

@@ -110,13 +110,11 @@ Offline attacks are not subject to the original application's login limits. Thei
 
 ### Who Do Attackers Target?
 
-Not all accounts have the same value to an attacker.
+Not all accounts have the same value to an attacker. Like most criminals, the main goal is for financial gain and ransom, but can include espionage, political (hacktivism), and revenge.
 
-System administrators, domain administrators, and database administrators are particularly valuable targets because their accounts may have elevated privileges and access to sensitive information.
+These hackers target your passwords as they are your main line of defense and rely on the human aspect, which is prone to errors. For most appliances, valid credentials are seen as enough to authenticate the user. 
 
-The compromise of a privileged account can have consequences far beyond the account itself. It may expose additional systems, confidential data, and other user accounts.
-
-This illustrates the relationship between credential security and privilege escalation.
+More often times than not, hackers will target high position personnel because they have more access to sensitive information. System administrators, domain administrators, and database administrators are particularly valuable targets because their accounts may have elevated privileges and access to sensitive information. The compromise of a privileged account can have consequences far beyond the account itself. It may expose additional systems, confidential data, and other user accounts.
 
 ### Why Attackers Have an Advantage
 

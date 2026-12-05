@@ -18,8 +18,6 @@ Passwords are the keys to our digital identities. From social media accounts to 
 
 Yet, despite advancements in cybersecurity, passwords remain a significant security weakness.
 
-A study published by Kaspersky found that 59% of the passwords in its analyzed dataset could be cracked in under an hour under the study's testing conditions.
-
 How can passwords be so vulnerable? Why do people continue to use weak passwords, how do attackers compromise them, and what can individuals and organizations do to protect themselves?
 
 ## 1. The World's Most Common Passwords
@@ -70,6 +68,22 @@ This is known as offline password cracking.
 Modern password storage systems should also use unique salts and specialized password-hashing algorithms to make these attacks more computationally expensive.
 
 ## 3. What Is Password Cracking?
+
+<div style="text-align: center; font-style: italic; font-size: 1.15rem; line-height: 1.8; max-width: 700px; margin: 2rem auto;">
+
+  <p>
+    A study by Kaspersky found that 59% of the passwords
+    in its analyzed dataset could be cracked in under
+    an hour using modern computing hardware.
+  </p>
+
+  <p style="font-size: 0.95rem;">
+    — <a href="https://www.kaspersky.com/blog/password-can-be-hacked-in-one-hour/51469/"
+         target="_blank"
+         rel="noopener noreferrer">Kaspersky, 2024</a>
+  </p>
+
+</div>
 
 Password cracking refers to techniques used to discover or recover passwords.
 

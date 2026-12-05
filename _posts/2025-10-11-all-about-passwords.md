@@ -51,7 +51,7 @@ Others may put too much trust in modern security systems. They fail to realize t
 
 To provide a scope on how dangerous this can be, in 2017, Equifax suffered a data breach that impacted 147 million customers. You can read more about it <a href="https://www.breachsense.com/blog/equifax-data-breach/">here</a>.
 
-## 2. How Passwords Are Stored
+## 3. How Passwords Are Stored
 
 Before understanding password cracking, it is important to understand how passwords are stored.
 
@@ -67,7 +67,7 @@ This is known as offline password cracking.
 
 Modern password storage systems should also use unique salts and specialized password-hashing algorithms to make these attacks more computationally expensive.
 
-## 3. What Is Password Cracking?
+## 4. What Is Password Cracking?
 
 <div style="text-align: center; font-style: italic; font-size: 1.15rem; line-height: 1.8; max-width: 700px; margin: 2rem auto;">
 
@@ -106,7 +106,7 @@ Online attacks may be restricted by account lockouts, rate limits, and security 
 
 Offline attacks are not subject to the original application's login limits. Their effectiveness depends on password strength, the hashing algorithm, and available computing resources.
 
-## 4. The Psychology Behind Password Attacks
+## 5. The Psychology Behind Password Attacks
 
 ### Who Do Attackers Target?
 
@@ -127,9 +127,9 @@ Defenders, on the other hand, must balance security with usability. Excessively 
 
 This creates a challenge for organizations attempting to prevent credential-based attacks without disrupting normal operations.
 
-## 5. Common Password Attacks
+## 6. Common Password Attacks
 
-### 5.1 Password Guessing
+### 6.1 Password Guessing
 
 Usernames are often relatively predictable. In many cases, an individual's email address also serves as their username.
 
@@ -148,7 +148,7 @@ Information shared publicly on social media can further increase the risks assoc
 
 Password guessing may generate failed authentication events that can be detected through security monitoring.
 
-### 5.2 Dictionary Attacks
+### 6.2 Dictionary Attacks
 
 A dictionary attack is a technique that tests candidate passwords drawn from a collection of words and commonly used passwords.
 
@@ -158,7 +158,7 @@ They exploit the fact that human-generated passwords frequently contain recogniz
 
 However, dictionary attacks are less effective against sufficiently long, randomly generated passwords that do not follow recognizable patterns.
 
-### 5.3 Brute-Force Attacks
+### 6.3 Brute-Force Attacks
 
 A brute-force attack systematically explores possible password combinations.
 
@@ -194,7 +194,7 @@ This demonstrates why password length is such an important factor in password se
 
 However, the actual time required to crack a password also depends on the hashing algorithm, available hardware, and whether the password was generated randomly.
 
-### 5.4 Credential Stuffing
+### 6.4 Credential Stuffing
 
 Credential stuffing is an automated attack that relies on previously compromised credentials.
 
@@ -208,7 +208,7 @@ Individuals can check whether their email addresses have appeared in known data 
 
 [Have I Been Pwned](https://haveibeenpwned.com/)
 
-### 5.5 Password Spraying
+### 6.5 Password Spraying
 
 Password spraying is a credential-based attack that involves testing a small number of commonly used passwords against multiple accounts.
 
@@ -230,7 +230,7 @@ Organizations can reduce this risk through multi-factor authentication, compromi
 
 Although these attacks differ in methodology, they all demonstrate how weaknesses in password selection and authentication systems can create security vulnerabilities.
 
-## 6. Social Engineering and Human-Based Attacks
+## 7. Social Engineering and Human-Based Attacks
 
 Not every password attack requires sophisticated technology.
 
@@ -240,7 +240,7 @@ Instead of attacking a cryptographic system directly, social engineering targets
 
 The increasing sophistication of artificial intelligence, deepfakes, and automated communications introduces additional challenges in determining whether an interaction is legitimate.
 
-### 6.1 Phishing
+### 7.1 Phishing
 
 Phishing involves deceptive communications that impersonate legitimate individuals or organizations.
 
@@ -250,7 +250,7 @@ These messages often create a false sense of urgency to discourage careful consi
 
 Users should avoid accessing password-reset pages through suspicious links and instead navigate directly to the organization's official website.
 
-### 6.2 Vishing
+### 7.2 Vishing
 
 Vishing, or voice phishing, relies on deceptive phone calls rather than written messages.
 
@@ -260,7 +260,7 @@ Like phishing, vishing frequently relies on urgency, fear, and trust to influenc
 
 AI-generated voices introduce another challenge by making impersonation increasingly convincing.
 
-### 6.3 Password Reset Abuse
+### 7.3 Password Reset Abuse
 
 Password reset mechanisms are designed to help legitimate users regain access to their accounts.
 
@@ -268,9 +268,9 @@ However, weaknesses in identity verification can allow these mechanisms to be ab
 
 This illustrates why account recovery procedures must be treated as an important part of authentication security rather than simply a convenience feature.
 
-## 7. Hash-Based Attacks
+## 8. Hash-Based Attacks
 
-### 7.1 Rainbow Table Attacks
+### 8.1 Rainbow Table Attacks
 
 Rainbow tables are precomputed data structures that help recover passwords from certain types of password hashes.
 
@@ -280,7 +280,7 @@ Rainbow table attacks demonstrate why storing unsalted password hashes is insecu
 
 A unique salt makes identical passwords produce different stored values, reducing the usefulness of precomputed tables.
 
-### 7.2 Pass-the-Hash Attacks
+### 8.2 Pass-the-Hash Attacks
 
 Pass-the-hash (PtH) is a technique associated with authentication protocols such as NT LAN Manager (NTLM).
 
@@ -290,7 +290,7 @@ This differs from conventional password cracking because the original password d
 
 Pass-the-hash demonstrates that protecting authentication material is just as important as protecting passwords themselves.
 
-## 8. The Problem of Password Reuse
+## 9. The Problem of Password Reuse
 
 One of the most significant weaknesses in password security is password reuse.
 
@@ -315,7 +315,7 @@ Password reuse creates a chain reaction. Even if a user creates a strong passwor
 
 A strong password is not necessarily a secure password if it has already been compromised elsewhere.
 
-## 9. What Makes a Strong Password?
+## 10. What Makes a Strong Password?
 
 In today's digital world, passwords are the keys to our personal information. Yet not all passwords provide the same level of security.
 
@@ -337,7 +337,7 @@ Length, randomness, and uniqueness are particularly important. For example, a ra
 
 Passwords should never be reused simply because they appear sufficiently complicated.
 
-## 10. Password Managers
+## 11. Password Managers
 
 Remembering a different, sufficiently strong password for every website is difficult.
 
@@ -366,7 +366,7 @@ Password managers help users avoid choosing between convenience and security.
 
 Instead of memorizing dozens of passwords, users can protect their password vault with a strong master password and additional authentication measures.
 
-## 11. Defending Against Password Attacks
+## 12. Defending Against Password Attacks
 
 Password security is a shared responsibility between individuals and organizations.
 
@@ -392,7 +392,7 @@ Password security is a shared responsibility between individuals and organizatio
 
 No single security mechanism can prevent every password attack. Effective protection requires multiple layers of defense.
 
-## 12. Key Takeaways
+## 13. Key Takeaways
 
 Passwords demonstrate an important principle in cybersecurity: security is not solely a technological problem, but also a human one.
 

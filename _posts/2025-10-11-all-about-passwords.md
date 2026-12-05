@@ -10,6 +10,10 @@ featured: false
 
 ## Introduction
 
+If you are reading this blog, most likely you have used a password before. If you haven't, I would be worried because they are the base layer of protection for sensitive information in almost every website.
+
+Passwords verify whether a person is authorized to log in. But like many things, passwords are imperfect, meaning that they are all crackable. Still, we can make it near-perfect in the aspect that it is unbreachable while mainting readability.
+
 Passwords are the keys to our digital identities. From social media accounts to financial institutions and corporate networks, passwords remain one of the most widely used methods of authentication.
 
 Yet, despite advancements in cybersecurity, passwords remain a significant security weakness.
@@ -20,7 +24,20 @@ How can passwords be so vulnerable? Why do people continue to use weak passwords
 
 ## 1. The World's Most Common Passwords
 
-According to a dataset analyzed by NordPass in 2024, some of the world's most commonly used passwords were remarkably simple.
+First, we need to look at the most common passwords to see why they are so popular—and in this case, popular means bad (common equates to known and known equates to vulnerable). According to a dataset analyzed by NordPass in 2024, some of the world's most commonly used passwords were remarkably simple.
+
+<figure style="text-align: center; margin: 2rem 0;">
+  <img
+    src="{{ '/assets/blogs/all-about-passwords/most-common-passwords.png' | relative_url }}"
+    alt="The world's 25 most common passwords in 2024, ranked by frequency of use."
+    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
+    loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
+    Figure 1. The World's Most Common Passwords.
+    Visualization by Visual Capitalist.
+    Data source: <a href="https://nordpass.com/most-common-passwords/">NordPass (2024)</a>.
+  </figcaption>
+</figure>
 
 | Rank | Password | Number of Times Used |
 | --- | --- | ---: |

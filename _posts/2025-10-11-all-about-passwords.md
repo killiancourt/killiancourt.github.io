@@ -401,9 +401,9 @@ Ultimately, password security is not about creating the most complicated passwor
 3. [BeyondTrust — Password Cracking 101: Attacks and Defenses Explained](https://www.beyondtrust.com/blog/entry/password-cracking-101-attacks-defenses-explained)
 4. [Okta — Password Hacking](https://www.okta.com/en-au/identity-101/password-hacker/)
 5. [Have I Been Pwned](https://haveibeenpwned.com/)
-6. [Trevino, Aranza. “What Makes a Strong Password? Tips for Creating Strong Passwords.” Keeper Security Blog, 31 Aug. 2023] (https://www.keepersecurity.com/blog/2023/08/31/what-makes-a-strong-password/)
-7. [Shelwell, Gareth. “10 Tips To Create A Strong Password In 2026.” Can I Phish Blog, accessed 19 Jan. 2026] (https://caniphish.com/blog/how-to-create-strong-passwords)
-8. [Authentication Cheat Sheet.” OWASP Cheat Sheet Series] (https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
-9. [V6 Authentication.” OWASP Application Security Verification Standard 5.0, OWASP] (https://asvs.owasp.org/)
+6. [Trevino, Aranza. “What Makes a Strong Password? Tips for Creating Strong Passwords.” Keeper Security Blog, 31 Aug. 2023](https://www.keepersecurity.com/blog/2023/08/31/what-makes-a-strong-password/)
+7. [Shelwell, Gareth. “10 Tips To Create A Strong Password In 2026.” Can I Phish Blog, accessed 19 Jan. 2026](https://caniphish.com/blog/how-to-create-strong-passwords)
+8. [Authentication Cheat Sheet.” OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+9. [V6 Authentication.” OWASP Application Security Verification Standard 5.0, OWASP](https://asvs.owasp.org/)
 
 

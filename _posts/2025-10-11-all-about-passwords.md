@@ -131,9 +131,9 @@ This creates a challenge for organizations attempting to prevent credential-base
 
 ### 6.1 Password Guessing
 
-Usernames are often relatively predictable. In many cases, an individual's email address also serves as their username.
+One of the most popular ways to gain access is to just simply guess a password and hope for the best. A random guess password attack rarely succeeds because of the vast amount of available passwords but it's success rate can be boosted if the attackers knows information about the target. This is because most passwords are associated with familiar subjects such as pet names, address, and hobbies—all of which can be easily attained from social media.
 
-Passwords can become similarly predictable when users rely on familiar words, personal information, or recognizable patterns.
+Usernames are often relatively predictable. In many cases, an individual's email address also serves as their username.
 
 Common examples of weak password patterns include:
 
@@ -146,7 +146,7 @@ Common examples of weak password patterns include:
 
 Information shared publicly on social media can further increase the risks associated with passwords based on personal information.
 
-Password guessing may generate failed authentication events that can be detected through security monitoring.
+Password guessing attacks usually leave evidence in logs of failed password guesses that can lead to notifications for targeted individuals.
 
 ### 6.2 Dictionary Attacks
 

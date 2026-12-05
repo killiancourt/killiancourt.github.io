@@ -318,7 +318,20 @@ Other best practices include:
 - Changing passwords when they are suspected or known to be compromised.
 - Although uppercase letters, lowercase letters, numbers, and special characters can increase the number of possible combinations, predictable substitutions do not necessarily make a password secure.
 
-Length, randomness, and uniqueness are particularly important. For example, a randomly generated password may be more resistant to guessing than a familiar word with predictable character substitutions. Passwords should never be reused simply because they appear sufficiently complicated.
+Length, randomness, and uniqueness are particularly important. For example, a randomly generated password may be more resistant to guessing than a familiar word with predictable character substitutions. 
+
+Passwords should never be reused simply because they appear sufficiently complicated.
+
+<figure style="text-align: center; margin: 2rem 0;">
+  <img
+    src="{{ '/assets/img/blogs/all-about-passwords/password-reuse.webp' | relative_url }}"
+    alt="password resuse"
+    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
+    loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
+    Figure 2. Password Reuse
+  </figcaption>
+</figure>
 
 ## 10. Password Managers
 

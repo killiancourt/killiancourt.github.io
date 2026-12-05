@@ -39,27 +39,19 @@ First, we need to look at the most common passwords to see why they are so popul
   </figcaption>
 </figure>
 
-| Rank | Password | Number of Times Used |
-| --- | --- | ---: |
-| 1 | `123456` | 3,018,050 |
-| 2 | `123456789` | 1,625,135 |
-| 3 | `12345678` | 884,740 |
-| 4 | `password` | 692,151 |
-| 5 | `qwerty123` | 642,638 |
-
-Source: NordPass (2024).
-
 These passwords demonstrate a common problem in cybersecurity: people frequently prioritize convenience over security.
 
 ### Why Do People Use Weak Passwords?
 
-One reason is memorability. Oftentimes, it is difficult for people to remember different passwords for every website without using a password manager. As a result, they tend to choose simpler, more predictable passwords.
+You probably realized it already, but all these passwords share the same quality in that they are all very memorable. For most people, they think using a different password for every application is irksome. And the thought of installing a password manager is bothersome.
 
 For example, a password such as `123456` is much easier to remember than a randomly generated combination of letters, numbers, and symbols.
 
-Another reason is that people may place too much trust in modern security systems. They assume that technological advancements alone will protect their information, overlooking the importance of their own security practices.
+This isn't your fault, the human brain tends to chase short-term satisfaction rather than long term because it feels so much easier to create a short, simple password than a long, complicated one.
 
-Technology alone is not foolproof. Even sophisticated security systems rely on the human element.
+Others may put too much trust in modern security systems. They fail to realize that technology alone is not 100% foolproof and that most systems heavily rely on the human aspect. Technology alone is not foolproof. Even sophisticated security systems rely on the human element.
+
+To provide a scope on how dangerous this can be, in 2017, Equifax suffered a data breach that impacted 147 million customers. You can read more about it <a href="https://www.breachsense.com/blog/equifax-data-breach/">here</a>.
 
 ## 2. How Passwords Are Stored
 

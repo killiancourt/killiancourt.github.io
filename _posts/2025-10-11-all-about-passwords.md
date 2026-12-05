@@ -286,11 +286,18 @@ One of the most significant weaknesses in password security is password reuse.
 
 A survey illustrated in my original article reported the following results:
 
-| Password Behavior | Percentage |
-| --- | ---: |
-| Reuse passwords for multiple, but not all, accounts | 52% |
-| Use a different password for every account | 35% |
-| Reuse the same password for all accounts | 13% |
+<figure style="text-align: center; margin: 2rem 0;">
+  <img
+    src="{{ '/assets/img/blogs/all-about-passwords/password-reuse.webp' | relative_url }}"
+    alt="password resuse"
+    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
+    loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
+    Figure 2. Password Reuse  
+    Data source: <a href="https://atlanticdatasecurity.com/hubfs/AtlanticDataSecurity_August2024/pdf/google_security_infographic.pdf?utm_source=chatgpt.com#page=1">Google and Harris Poll (2019)</a>. 
+  </figcaption>
+</figure>
+
 
 According to these figures, 65% of respondents reused passwords across at least some of their accounts.
 
@@ -321,17 +328,6 @@ Other best practices include:
 Length, randomness, and uniqueness are particularly important. For example, a randomly generated password may be more resistant to guessing than a familiar word with predictable character substitutions. 
 
 Passwords should never be reused simply because they appear sufficiently complicated.
-
-<figure style="text-align: center; margin: 2rem 0;">
-  <img
-    src="{{ '/assets/img/blogs/all-about-passwords/password-reuse.webp' | relative_url }}"
-    alt="password resuse"
-    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
-    loading="lazy">
-  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
-    Figure 2. Password Reuse
-  </figcaption>
-</figure>
 
 ## 10. Password Managers
 

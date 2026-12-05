@@ -150,13 +150,9 @@ Password guessing attacks usually leave evidence in logs of failed password gues
 
 ### 6.2 Dictionary Attacks
 
-A dictionary attack is a technique that tests candidate passwords drawn from a collection of words and commonly used passwords.
+Dictionary attacks leverage a dictionary of popular passwords against an account using automated techniques. They exploit the fact that human-generated passwords frequently contain recognizable words, names, and predictable variations. Like Password Guessing attacks, the process of attaining credentials can be sped up with knowledge of the individual and the passwords length and complexity requirement.
 
-Unlike brute-force attacks, dictionary attacks focus on passwords that people are more likely to choose.
-
-They exploit the fact that human-generated passwords frequently contain recognizable words, names, and predictable variations.
-
-However, dictionary attacks are less effective against sufficiently long, randomly generated passwords that do not follow recognizable patterns.
+To mimic real passwords, some dictionaries might mix in special characters. Although a weakness of dictionary attacks are that they only work if passwords are real words such. If you were to use a passphrase, this would most likely evade a dictionary attack attempt. Dictionary attacks are less effective against sufficiently long, randomly generated passwords that do not follow recognizable patterns.
 
 ### 6.3 Brute-Force Attacks
 

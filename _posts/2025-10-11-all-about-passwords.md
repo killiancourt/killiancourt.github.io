@@ -28,7 +28,7 @@ First, we need to look at the most common passwords to see why they are so popul
 
 <figure style="text-align: center; margin: 2rem 0;">
   <img
-    src="{{ '/assets/blogs/all-about-passwords/most-common-passwords.png' | relative_url }}"
+    src="{{ '/assets/img/blogs/all-about-passwords/most-common-passwords.png' | relative_url }}"
     alt="The world's 25 most common passwords in 2024, ranked by frequency of use."
     style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
     loading="lazy">

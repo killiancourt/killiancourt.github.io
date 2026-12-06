@@ -264,13 +264,24 @@ This illustrates why account recovery procedures must be treated as an important
 
 ### 8.1 Rainbow Table Attacks
 
-Rainbow tables are precomputed data structures that help recover passwords from certain types of password hashes.
+Websites don't store passwords as they are because if there was a data breach, the passwords would be out in the open with no 2nd layer of protection. That's why they convert passwords into hashes. Hashing is a mathematical function that converts an input into a list of unreadable characters. This means that each input exactly correlates to an exact output.
 
-They use a time-memory trade-off to reduce the storage required compared with storing every possible password and its corresponding hash.
+<figure style="text-align: center; margin: 2rem 0;">
+  <img
+    src="{{ '/assets/img/blogs/all-about-passwords/sha256.webp' | relative_url }}"
+    alt="SHA256 Generator"
+    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
+    loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
+    Figure 2. SHA256 Generator.
+  </figcaption>
+</figure>
 
-Rainbow table attacks demonstrate why storing unsalted password hashes is insecure.
+Above, I hashed the popular password '123456' and it resulted in '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'. 
 
-A unique salt makes identical passwords produce different stored values, reducing the usefulness of precomputed tables.
+A rainbow table is a table that contains the hash of commonly used passwords usually from data breaches. If a hacker manages to infiltrates an application and finds a hash, they can compare it to a rainbow table and figure out the password. 
+
+Rainbow table attacks demonstrate why storing unsalted password hashes is insecure. A unique salt makes identical passwords produce different stored values, reducing the usefulness of precomputed tables.
 
 ### 8.2 Pass-the-Hash Attacks
 

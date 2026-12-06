@@ -188,9 +188,7 @@ However, the actual time required to crack a password also depends on the hashin
 
 ### 6.4 Credential Stuffing
 
-Credential stuffing is an automated attack that relies on previously compromised credentials.
-
-Unlike brute-force and dictionary attacks, credential stuffing does not necessarily involve guessing passwords. Instead, it exploits password reuse across different websites and applications.
+Credential stuffing uses previously leaked passwords to try and gain access to an account. Hackers can get these credentials off the dark web or by physically taking it. This is different from dictionary and brute force attacks as it automates password authentican on previous used passwords instead of trying every single combination or using a list of words.
 
 For example, if credentials from one website are exposed in a data breach, other accounts using the same credentials may also become vulnerable.
 

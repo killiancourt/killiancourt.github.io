@@ -236,17 +236,34 @@ Although these attacks differ in methodology, they all demonstrate how weaknesse
 
 </div>
 
-Not every password attack requires sophisticated technology. Social engineering involves psychological manipulation designed to trick individuals into revealing sensitive information or making security mistakes. Instead of attacking a cryptographic system directly, social engineering targets the person using it. The increasing sophistication of artificial intelligence, deepfakes, and automated communications introduces additional challenges in determining whether an interaction is legitimate.
+Not every password attack requires sophisticated technology. Social engineering involves psychological manipulation designed to trick individuals into revealing sensitive information or making security mistakes. Instead of attacking a cryptographic system directly, social engineering targets the person using it. 
+
+The increasing sophistication of artificial intelligence, deepfakes, and automated communications introduces additional challenges in determining whether an interaction is legitimate.
 
 ### 7.1 Phishing
 
-Phishing involves deceptive communications that impersonate legitimate individuals or organizations.
+Phishing involves deceptive communications that impersonate legitimate individuals or organizations. It attempts to steal credentials typically though emails, texts, and phone calls. They do this by pretending to be a trustworthy source. Phishing utilize fear and panic to trick the target into handing over private information.
+
+<figure style="text-align: center; margin: 2rem 0;">
+  <img
+    src="{{ '/assets/img/blogs/all-about-passwords/phishing.webp' | relative_url }}"
+    alt="phishing"
+    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
+    loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
+    Figure 2. Phishing
+  </figcaption>
+</>
 
 A common example is a fraudulent email claiming that a user's password has been compromised and that immediate action is required.
 
 These messages often create a false sense of urgency to discourage careful consideration.
 
 Users should avoid accessing password-reset pages through suspicious links and instead navigate directly to the organization's official website.
+
+<a href="https://phishingquiz.withgoogle.com/"
+         target="_blank"
+         rel="noopener noreferrer">Here is a quick google quiz on detecting fishing</a>
 
 ### 7.2 Vishing
 
@@ -272,7 +289,7 @@ This illustrates why account recovery procedures must be treated as an important
 
 Websites don't store passwords as they are because if there was a data breach, the passwords would be out in the open with no 2nd layer of protection. That's why they convert passwords into hashes. Hashing is a mathematical function that converts an input into a list of unreadable characters. This means that each input exactly correlates to an exact output.
 
-<figure style="text-align: center; margin: 2rem 0;">
+< style="text-align: center; margin: 2rem 0;">
   <img
     src="{{ '/assets/img/blogs/all-about-passwords/sha256.webp' | relative_url }}"
     alt="SHA256 Generator"

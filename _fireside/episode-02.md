@@ -9,6 +9,7 @@ speakers:
   - name: Yuan Tian
     position: Associate Professor 
     organization: UCLA
+    website: "https://samueli.ucla.edu/people/yuan-tian/"
 
 category: research
 category_label: "AI Security · CS Education"
@@ -25,7 +26,6 @@ tags:
   - Computer Science Education
   - Digital Privacy
 
-guest_website: "https://samueli.ucla.edu/people/yuan-tian/"
 host: "NextGen Cyber Club"
 ---
 

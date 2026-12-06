@@ -137,7 +137,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: Zero Day Journal # blog_name will be displayed in your blog page
+blog_name: zero day journal # blog_name will be displayed in your blog page
 blog_description: Exploring cybersecurity, artificial intelligence, and the evolving digital world
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts

@@ -156,9 +156,7 @@ To mimic real passwords, some dictionaries might mix in special characters. Alth
 
 ### 6.3 Brute-Force Attacks
 
-A brute-force attack systematically explores possible password combinations.
-
-The effectiveness of brute force depends heavily on password length, the number of possible characters, and the computational resources available.
+A brute-force attack systematically explores possible password combinations. It uses an automated technique that tries all possible password combinations. The effectiveness of brute force depends heavily on password length, the number of possible characters, and the computational resources available. This method is very efficient for passwords short in length but can take years for longer passwords.
 
 The number of possible combinations can be expressed as:
 
@@ -172,7 +170,7 @@ Where:
 - $C$ is the number of available characters.
 - $L$ is the password length.
 
-Assuming a hypothetical character set containing 64 possible characters, the number of combinations increases exponentially with password length.
+Assuming an alphanumeric character set contains 64 possible characters with both numbers (0-9) and letters (A-Z, a-z), the number of combinations increases exponentially with password length. 
 
 | Password Length | Calculation | Possible Combinations |
 | ---: | --- | ---: |
@@ -184,9 +182,7 @@ Assuming a hypothetical character set containing 64 possible characters, the num
 | 9 | 64^9 | 18,014,398,509,481,984 |
 | 10 | 64^10 | 1,152,921,504,606,846,976 |
 
-Each additional character multiplies the number of possible combinations by 64.
-
-This demonstrates why password length is such an important factor in password security.
+Each additional character multiplies the number of possible combinations by 64. This demonstrates why password length is such an important factor in password security.
 
 However, the actual time required to crack a password also depends on the hashing algorithm, available hardware, and whether the password was generated randomly.
 

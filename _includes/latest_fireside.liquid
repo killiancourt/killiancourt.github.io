@@ -1,0 +1,65 @@
+{% assign latest_fireside = site.fireside | sort: "date" | reverse %}
+
+{% if latest_fireside.size > 0 %}
+
+<div class="news">
+
+  <div class="table-responsive">
+
+    <table class="table table-sm table-borderless">
+
+      {% for interview in latest_fireside limit:1 %}
+
+        <tr>
+
+          <th scope="row" style="width: 20%; white-space: nowrap;">
+            {{ interview.date | date: "%b %-d, %Y" }}
+          </th>
+
+          <td>
+
+            <a href="{{ interview.url | relative_url }}">
+              {{ interview.title }}
+            </a>
+
+            <div style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 4px;">
+
+              {% if interview.speakers %}
+
+                {% for speaker in interview.speakers %}
+                  {{ speaker.name }}{% unless forloop.last %} &amp; {% endunless %}
+                {% endfor %}
+
+                {% assign organizations = interview.speakers | map: "organization" | uniq %}
+
+                &nbsp;·&nbsp;
+                {{ organizations | join: ", " }}
+
+              {% else %}
+
+                {{ interview.guest }}
+                &nbsp;·&nbsp;
+                {{ interview.organization }}
+
+              {% endif %}
+
+            </div>
+
+          </td>
+
+        </tr>
+
+      {% endfor %}
+
+    </table>
+
+  </div>
+
+  <a href="{{ '/fireside/' | relative_url }}"
+     style="font-size: 0.9rem;">
+    View all fireside chats &rarr;
+  </a>
+
+</div>
+
+{% endif %}

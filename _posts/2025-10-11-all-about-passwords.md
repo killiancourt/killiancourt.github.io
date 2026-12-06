@@ -247,12 +247,13 @@ Phishing involves deceptive communications that impersonate legitimate individua
 <figure style="text-align: center; margin: 2rem 0;">
   <img
     src="{{ '/assets/img/blogs/all-about-passwords/phishing.webp' | relative_url }}"
-    alt="phishing"
+    alt="Diagram illustrating a phishing attack"
     style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
     loading="lazy">
   <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
     Figure 2. Phishing
   </figcaption>
+</figure>
 
 A common example is a fraudulent email claiming that a user's password has been compromised and that immediate action is required.
 
@@ -288,14 +289,14 @@ This illustrates why account recovery procedures must be treated as an important
 
 Websites don't store passwords as they are because if there was a data breach, the passwords would be out in the open with no 2nd layer of protection. That's why they convert passwords into hashes. Hashing is a mathematical function that converts an input into a list of unreadable characters. This means that each input exactly correlates to an exact output.
 
-< style="text-align: center; margin: 2rem 0;">
+<figure style="text-align: center; margin: 2rem 0;">
   <img
     src="{{ '/assets/img/blogs/all-about-passwords/sha256.webp' | relative_url }}"
     alt="SHA256 Generator"
     style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
     loading="lazy">
   <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
-    Figure 2. SHA256 Generator.
+    Figure 3. SHA256 Generator.
   </figcaption>
 </figure>
 

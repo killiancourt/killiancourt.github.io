@@ -1,11 +1,7 @@
 {% assign latest_fireside = site.fireside | sort: "date" | reverse %}
 
-{% if latest_fireside.size > 0 %}
-
 <div class="news">
-
   <div class="table-responsive">
-
     <table class="table table-sm table-borderless">
 
       {% for interview in latest_fireside limit:1 %}
@@ -24,7 +20,7 @@
 
             <div style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 4px;">
 
-              {% if interview.speakers %}
+              {% if interview.speakers and interview.speakers.size > 0 %}
 
                 {% for speaker in interview.speakers %}
                   {{ speaker.name }}{% unless forloop.last %} &amp; {% endunless %}
@@ -52,7 +48,6 @@
       {% endfor %}
 
     </table>
-
   </div>
 
   <a href="{{ '/fireside/' | relative_url }}"
@@ -61,5 +56,3 @@
   </a>
 
 </div>
-
-{% endif %}

@@ -265,7 +265,7 @@ Users should avoid accessing password-reset pages through suspicious links and i
          target="_blank"
          rel="noopener noreferrer">Here is a quick google quiz on detecting fishing</a>
 
-### 7.2 Vishing
+### 7.2 Vishing/Deepfake
 
 Vishing, or voice phishing, relies on deceptive phone calls rather than written messages.
 
@@ -273,7 +273,7 @@ Attackers may impersonate banks, technical support representatives, or other tru
 
 Like phishing, vishing frequently relies on urgency, fear, and trust to influence a victim's decisions.
 
-AI-generated voices introduce another challenge by making impersonation increasingly convincing.
+AI-generated voices introduce another challenge by making impersonation increasingly convincing. You've probably heard of deepfakes before on social media platforms. Although they can be used for content, many attackers utilize deepfakes to mimic a real human being.
 
 ### 7.3 Password Reset Abuse
 

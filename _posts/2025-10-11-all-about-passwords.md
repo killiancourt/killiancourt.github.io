@@ -222,13 +222,21 @@ Although these attacks differ in methodology, they all demonstrate how weaknesse
 
 ## 7. Social Engineering and Human-Based Attacks
 
-Not every password attack requires sophisticated technology.
+<div style="text-align: center; font-style: italic; font-size: 1.15rem; line-height: 1.8; max-width: 700px; margin: 2rem auto;">
 
-Social engineering involves psychological manipulation designed to trick individuals into revealing sensitive information or making security mistakes.
+  <p>
+    Social Enginnering is an attempt to trick someone into revealing information (e.g., a password) that can be used to attack systems or networks.
+  </p>
 
-Instead of attacking a cryptographic system directly, social engineering targets the person using it.
+  <p style="font-size: 0.95rem;">
+    — <a href="https://csrc.nist.gov/glossary/term/social_engineering"
+         target="_blank"
+         rel="noopener noreferrer">NIST</a>
+  </p>
 
-The increasing sophistication of artificial intelligence, deepfakes, and automated communications introduces additional challenges in determining whether an interaction is legitimate.
+</div>
+
+Not every password attack requires sophisticated technology. Social engineering involves psychological manipulation designed to trick individuals into revealing sensitive information or making security mistakes. Instead of attacking a cryptographic system directly, social engineering targets the person using it. The increasing sophistication of artificial intelligence, deepfakes, and automated communications introduces additional challenges in determining whether an interaction is legitimate.
 
 ### 7.1 Phishing
 

@@ -10,8 +10,8 @@ speakers:
     position: Associate Professor 
     organization: UCLA
 
-category: "Academic Research"
-category_label: "AI Security"
+category: research
+category_label: "AI Security · Smart Devices · Digital Privacy"
 
 image: /assets/img/fireside/UCLA_Tian_Dec2026.jpeg
 youtube_id: "E2vhTK9ABSM"

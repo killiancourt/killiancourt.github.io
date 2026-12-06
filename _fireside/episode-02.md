@@ -10,7 +10,7 @@ speakers:
     position: Associate Professor 
     organization: UCLA
 
-category: Academic Research
+category: "Academic Research"
 category_label: "AI Security"
 
 image: /assets/img/fireside/UCLA_Tian_Dec2026.jpeg

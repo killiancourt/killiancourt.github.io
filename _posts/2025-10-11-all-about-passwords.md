@@ -253,7 +253,6 @@ Phishing involves deceptive communications that impersonate legitimate individua
   <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
     Figure 2. Phishing
   </figcaption>
-</>
 
 A common example is a fraudulent email claiming that a user's password has been compromised and that immediate action is required.
 

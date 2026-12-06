@@ -79,7 +79,20 @@ layout: page
 
           <div class="episode-speaker">
 
-            <h3>{{ speaker.name }}</h3>
+            <h3>
+              
+            {% if speaker.website %}
+               <a href="{{ speaker.website }}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  {{ speaker.name }}
+              </a>
+            
+          {% else %}
+            {{ speaker.name }}
+          {% endif %}
+            
+            </h3>
 
             <div class="episode-affiliation">
 

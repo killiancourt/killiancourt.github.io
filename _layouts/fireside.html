@@ -1,8 +1,33 @@
+
 ---
 layout: page
 ---
 
 <style>
+  .episode-header {
+    display: grid;
+    grid-template-columns: 23% minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+    margin: 1.5rem 0;
+  }
+
+  .episode-poster {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: zoom-in;
+  }
+
+  .episode-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
   .episode-speakers {
     display: flex;
     flex-wrap: wrap;
@@ -32,6 +57,79 @@ layout: page
   .episode-speaker-link {
     font-size: 0.85rem;
   }
+
+  .episode-video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    margin: 20px 0 30px;
+  }
+
+  .episode-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  #fireside-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    width: fit-content;
+    height: fit-content;
+    max-width: 95vw;
+    max-height: 95vh;
+    overflow: visible;
+    cursor: zoom-out;
+  }
+
+  #fireside-lightbox:not([open]) {
+    display: none;
+  }
+
+  #fireside-lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+  }
+
+  #fireside-lightbox img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 90vw;
+    max-height: 88vh;
+    object-fit: contain;
+    border-radius: 6px;
+  }
+
+  .lightbox-close {
+    position: fixed;
+    top: 15px;
+    right: 25px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  @media (max-width: 767px) {
+    .episode-header {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .episode-poster {
+      max-width: 240px;
+    }
+  }
 </style>
 
 <p class="text-muted">
@@ -50,26 +148,21 @@ layout: page
 
 <hr>
 
-<div class="row align-items-start my-4">
+<div class="episode-header">
+  <div>
+    <button
+      type="button"
+      class="episode-poster"
+      aria-label="Enlarge event poster"
+      onclick="document.getElementById('fireside-lightbox').showModal()">
+      <img
+        src="{{ page.image | relative_url }}"
+        alt="{{ page.title | escape }} event poster">
+    </button>
+  </div>
 
-  <div class="col-md-3 col-sm-4">
-
-<button type="button"
-  onclick="document.getElementById('fireside-lightbox').showModal()"
-  aria-label="Enlarge event poster"
-  style="border: 0; padding: 0; background: transparent; cursor: zoom-in;">
-
-  <img
-    src="{{ page.image | relative_url }}"
-    class="img-fluid rounded"
-    alt="{{ page.title | escape }} event poster">
-
-</button>
-
-  <div class="col-md-9 col-sm-8">
-
+  <div>
     {% if page.speakers and page.speakers.size > 0 %}
-
       <h2>
         {% if page.speakers.size == 1 %}
           Guest Speaker
@@ -79,51 +172,37 @@ layout: page
       </h2>
 
       <div class="episode-speakers">
-
         {% for speaker in page.speakers %}
-
           <div class="episode-speaker">
-
             <h3>
-              
-            {% if speaker.website %}
-               <a href="{{ speaker.website }}"
+              {% if speaker.website and speaker.website != "" %}
+                <a href="{{ speaker.website }}"
                    target="_blank"
                    rel="noopener noreferrer">
                   {{ speaker.name }}
-              </a>
-            
-          {% else %}
-            {{ speaker.name }}
-          {% endif %}
-            
+                </a>
+              {% else %}
+                {{ speaker.name }}
+              {% endif %}
             </h3>
 
             <div class="episode-affiliation">
-
               {% if speaker.position and speaker.position != "" %}
                 {{ speaker.position }}<br>
               {% endif %}
-
               {{ speaker.organization }}
-
             </div>
 
             {% if speaker.website and speaker.website != "" %}
-
               <a href="{{ speaker.website }}"
                  class="episode-speaker-link"
                  target="_blank"
                  rel="noopener noreferrer">
                 Professional Website &rarr;
               </a>
-
             {% endif %}
-
           </div>
-
         {% endfor %}
-
       </div>
 
     {% else %}
@@ -136,50 +215,32 @@ layout: page
       </p>
 
       {% if page.guest_website and page.guest_website != "" %}
-
         <a href="{{ page.guest_website }}"
            target="_blank"
            rel="noopener noreferrer">
           Professional Website &rarr;
         </a>
-
       {% endif %}
 
     {% endif %}
 
     <p>{{ page.summary }}</p>
-
   </div>
-
 </div>
 
 {% if page.youtube_id and page.youtube_id != "" %}
 
 <h2>Watch the Conversation</h2>
 
-<div style="position: relative;
-            padding-bottom: 56.25%;
-            height: 0;
-            overflow: hidden;
-            border-radius: 8px;
-            margin: 20px 0 30px;">
-
+<div class="episode-video">
   <iframe
     src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id }}"
     title="{{ page.title | escape }}"
-    style="position: absolute;
-           top: 0;
-           left: 0;
-           width: 100%;
-           height: 100%;
-           border: 0;"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write;
-           encrypted-media; gyroscope;
-           picture-in-picture; web-share"
+           encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen>
   </iframe>
-
 </div>
 
 {% endif %}
@@ -199,58 +260,16 @@ layout: page
   &larr; Back to All Conversations
 </a>
 
-
-  <dialog id="fireside-lightbox"
+<dialog id="fireside-lightbox"
+        aria-label="Enlarged event poster"
         onclick="this.close()">
-
-  <button class="lightbox-close"
-          type="button"
-          aria-label="Close enlarged image">
+  <button
+    class="lightbox-close"
+    type="button"
+    aria-label="Close enlarged image">
     &times;
   </button>
-
   <img
     src="{{ page.image | relative_url }}"
     alt="{{ page.title | escape }} event poster">
-
 </dialog>
-
-<style>
-  #fireside-lightbox {
-    position: fixed;
-    inset: 0;
-    margin: auto;
-    border: none;
-    padding: 0;
-    background: transparent;
-    max-width: 95vw;
-    max-height: 95vh;
-    overflow: visible;
-    cursor: zoom-out;
-  }
-
-  #fireside-lightbox::backdrop {
-    background: rgba(0, 0, 0, 0.9);
-  }
-
-  #fireside-lightbox img {
-    display: block;
-    max-width: 90vw;
-    max-height: 88vh;
-    object-fit: contain;
-    border-radius: 6px;
-  }
-
-  .lightbox-close {
-    position: fixed;
-    top: 15px;
-    right: 25px;
-    color: white;
-    background: transparent;
-    border: none;
-    font-size: 40px;
-    cursor: pointer;
-  }
-</style>
-
-  

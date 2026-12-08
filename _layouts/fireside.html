@@ -97,15 +97,15 @@ layout: page
     background: rgba(0, 0, 0, 0.9);
   }
 
-  #fireside-lightbox img {
-    display: block;
-    width: auto;
-    height: auto;
-    max-width: 90vw;
-    max-height: 88vh;
-    object-fit: contain;
-    border-radius: 6px;
-  }
+#fireside-lightbox img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 50vw;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: 6px;
+}
 
   .lightbox-close {
     position: fixed;
@@ -119,15 +119,21 @@ layout: page
     z-index: 10;
   }
 
-  @media (max-width: 767px) {
-    .episode-header {
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-    }
+@media (max-width: 767px) {
+  .episode-header {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
 
-    .episode-poster {
-      max-width: 240px;
-    }
+  .episode-poster {
+    max-width: 240px;
+  }
+
+  #fireside-lightbox img {
+    max-width: 90vw;
+    max-height: 85vh;
+  }
+}
   }
 </style>
 

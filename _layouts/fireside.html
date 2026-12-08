@@ -54,12 +54,17 @@ layout: page
 
   <div class="col-md-3 col-sm-4">
 
-    <img
-      src="{{ page.image | relative_url }}"
-      class="img-fluid rounded"
-      alt="{{ page.title | escape }} - Fireside Chat">
+<button type="button"
+  onclick="document.getElementById('fireside-lightbox').showModal()"
+  aria-label="Enlarge event poster"
+  style="border: 0; padding: 0; background: transparent; cursor: zoom-in;">
 
-  </div>
+  <img
+    src="{{ page.image | relative_url }}"
+    class="img-fluid rounded"
+    alt="{{ page.title | escape }} event poster">
+
+</button>
 
   <div class="col-md-9 col-sm-8">
 
@@ -193,3 +198,59 @@ layout: page
 <a href="{{ '/fireside/' | relative_url }}">
   &larr; Back to All Conversations
 </a>
+
+
+  <dialog id="fireside-lightbox"
+        onclick="this.close()">
+
+  <button class="lightbox-close"
+          type="button"
+          aria-label="Close enlarged image">
+    &times;
+  </button>
+
+  <img
+    src="{{ page.image | relative_url }}"
+    alt="{{ page.title | escape }} event poster">
+
+</dialog>
+
+<style>
+  #fireside-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    border: none;
+    padding: 0;
+    background: transparent;
+    max-width: 95vw;
+    max-height: 95vh;
+    overflow: visible;
+    cursor: zoom-out;
+  }
+
+  #fireside-lightbox::backdrop {
+    background: rgba(0, 0, 0, 0.9);
+  }
+
+  #fireside-lightbox img {
+    display: block;
+    max-width: 90vw;
+    max-height: 88vh;
+    object-fit: contain;
+    border-radius: 6px;
+  }
+
+  .lightbox-close {
+    position: fixed;
+    top: 15px;
+    right: 25px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+  }
+</style>
+
+  

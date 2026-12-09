@@ -70,18 +70,7 @@ cv:
           - "Developed Python programs to analyze power consumption traces and successfully recover an AES-128 encryption key."
           - "Explored cybersecurity challenges in nontraditional computing environments, including satellite systems."
           - "Applied multidisciplinary cybersecurity knowledge and problem-solving skills in a week-long capstone challenge."
-
-      - company: CyberPatriot Summer Training Camp – NextGen Cyber Club
-        position: Cybersecurity Teaching Assistant
-        summary: A two-week summer training camp designed to prepare students for the CyberPatriot competition.
-        start_date: "2026-08"
-        end_date: "2026-08"
-        highlights:
-          - Assisted instructors in delivering hands-on cybersecurity training.
-          - Guided students through system hardening, vulnerability identification, and security configuration exercises.
-          - Helped participants troubleshoot technical challenges and develop systematic problem-solving skills.
-          - Supported students in preparing for competitive cyber defense challenges.
-   
+ 
       - company: Las Positas College
         position: Bay Area Cyber League Cyber Camp Participant
         date: "2025-06"

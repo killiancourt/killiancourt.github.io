@@ -12,13 +12,13 @@ featured: false
 
 If you are reading this blog, most likely you have used a password before. If you haven't, I would be worried because they are the base layer of protection for sensitive information in almost every website.
 
-Passwords verify whether a person is authorized to log in. But like many things, passwords are imperfect, meaning that they are all crackable. Still, we can make it near-perfect in the aspect that it is unbreachable while mainting readability.
+Passwords verify whether a person is authorized to log in. However passwords, if not treated carefully, are crackable. It is worthwhile to understand how to create and manage passwords to reduce the risk of security breaches. 
 
-Passwords are the keys to our digital identities. From social media accounts to financial institutions and corporate networks, passwords remain one of the most widely used methods of authentication.
+Passwords are the keys to our digital identities. From social media accounts to financial institutions and corporate networks, evern today, passwords still remain one of the most widely used methods of authentication.
 
-Yet, despite advancements in cybersecurity, passwords remain a significant security weakness.
+Yet, despite advancements in cybersecurity, password security remains a significant security concern. It servers as the first line of defense, however, their compromise can have widespread consequences. 
 
-How can passwords be so vulnerable? Why do people continue to use weak passwords, how do attackers compromise them, and what can individuals and organizations do to protect themselves?
+What makes passwords so vulnerable? Why do people continue to use weak passwords, how do attackers compromise them, and what can individuals and organizations do to protect themselves? This blog is dedicated to explore the world of passwords, from password complexity to password cracking and defense. 
 
 ## 1. The World's Most Common Passwords
 

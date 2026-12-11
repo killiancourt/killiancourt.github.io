@@ -321,7 +321,7 @@ A survey illustrated in my original article reported the following results:
     style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
     loading="lazy">
   <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
-    Figure 2. Password Reuse  
+    Figure 4. Password Reuse  
     Data source: <a href="https://atlanticdatasecurity.com/hubfs/AtlanticDataSecurity_August2024/pdf/google_security_infographic.pdf?utm_source=chatgpt.com#page=1">Google and Harris Poll (2019)</a>. 
   </figcaption>
 </figure>

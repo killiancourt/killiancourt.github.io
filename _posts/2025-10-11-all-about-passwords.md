@@ -81,11 +81,9 @@ Modern password storage systems should also use unique salts and specialized pas
 
 </div>
 
-Password cracking refers to techniques used to discover or recover passwords.
+So, when we refer to password cracking, we are normally referring the process of cracking one's hash and ultimately stealing your credentials for unauthorized access. (If your passwords are stored as plain text in a database, imagine a sql injection to get your entire database dumped!) 
 
-Threat actors may use password cracking to gain unauthorized access to accounts, sensitive information, or computer systems.
-
-Password cracking can involve manual guessing, automated techniques, and specialized software. These tools are commonly referred to as password crackers.
+Password cracking can involve manual guessing, automated techniques, and specialized software. These tools are commonly referred to as 'password crackers'.
 
 Although that may sound tedious, humans have evolved tools to automate this process. Hence, why it is so dangerous to use and repeat common and easy passwords. With the evolution of AI, this process is getting easier and easier.
 

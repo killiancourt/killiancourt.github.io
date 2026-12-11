@@ -314,7 +314,7 @@ Pass-the-hash demonstrates that protecting authentication material is just as im
 
 One of the most significant weaknesses in password security is password reuse.
 
-A survey illustrated in my original article reported the following results:
+Google, in partnership with Harris Poll, surveyed a nationally representative sample of 3000 adults (ages 16-50+) living in the U.S. to understand their beliefs and behaviors around online security. According to these figures, 65% of respondents reused passwords across at least some of their accounts.
 
 <figure style="text-align: center; margin: 2rem 0;">
   <img
@@ -327,9 +327,6 @@ A survey illustrated in my original article reported the following results:
     Data source: <a href="https://atlanticdatasecurity.com/hubfs/AtlanticDataSecurity_August2024/pdf/google_security_infographic.pdf?utm_source=chatgpt.com#page=1">Google and Harris Poll (2019)</a>. 
   </figcaption>
 </figure>
-
-
-Google, in partnership with Harris Poll, surveyed a nationally representative sample of 3000 adults (ages 16-50+) living in the U.S. to understand their beliefs and behaviors around online security. According to these figures, 65% of respondents reused passwords across at least some of their accounts.
 
 Password reuse creates a chain reaction. Even if a user creates a strong password, reusing it across multiple services increases the consequences of a single data breach.
 

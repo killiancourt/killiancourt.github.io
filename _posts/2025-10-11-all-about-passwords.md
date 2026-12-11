@@ -343,6 +343,12 @@ Strong password practices include:
 - Don’t use sequential numbers or letters.
 - Avoid using personal information (e.g. pets name, favorite hobbies, etc).
 
+Examples of a “strong” password
+
+ - #S3cur!TyR0cks#
+ - MdBe3c&4afden!
+ - MyBentleyDr3@ms* 
+
 Other best practices include:
 
 - Use a different password for every website or application that requires login credentials

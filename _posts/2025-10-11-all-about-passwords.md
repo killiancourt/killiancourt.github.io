@@ -196,18 +196,6 @@ Individuals can check whether their email addresses have appeared in known data 
 
 Password spraying is a credential-based attack that attempts to access many accounts by using a few common passwords. Conceptually, this is the opposite of a brute force password attack. Brute force attempts to gain authorized access to a single account by repeatedly pumping large quantities of password combinations.
 
-<figure style="text-align: center; margin: 2rem 0;">
-  <img
-    src="{{ '/assets/img/blogs/all-about-passwords/password-spraying.png' | relative_url }}"
-    alt="Password Spraying Attempt on All Users."
-    style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
-    loading="lazy">
-  <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
-    Figure 2. Password Spraying Attempt on All Users
-  </figcaption>
-</figure>
-
-
 During a password spraying attack, the threat actor attempts a single, commonly used password (such as “12345678” or “Passw0rd”) against many accounts before proceeding to attempt a second password, thus avoiding account lockouts.
 
 Organizations can reduce this risk through multi-factor authentication, compromised-password screening, and monitoring authentication activity across accounts.

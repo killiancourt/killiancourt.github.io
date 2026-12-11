@@ -302,7 +302,7 @@ Rainbow table attacks demonstrate why storing unsalted password hashes is insecu
 
 Pass-the-hash (PtH) is a technique associated with authentication protocols such as NT LAN Manager (NTLM).
 
-Rather than recovering the original human-readable password, an attacker may abuse an obtained password hash as authentication material.
+Rather than recovering the original human-readable password, an attacker may abuse an obtained password hash as authentication material. Pass-the-Hash (PtH) is a technique that allows an attacker to authenticate to a resource by using the underlying NT LAN Manager (NTLM) hash of a user’s password, in lieu of using the account’s actual human-readable password.
 
 This differs from conventional password cracking because the original password does not necessarily need to be discovered.
 

@@ -45,7 +45,7 @@ For example, a password such as `123456` is much easier to remember than a rando
 
 This isn't your fault, the human brain tends to chase short-term satisfaction rather than long term because it feels so much easier to create a short, simple password than a long, complicated one.
 
-Others may put too much trust in modern security systems. They fail to realize that technology alone is not 100% foolproof and that most systems heavily rely on the human aspect. Technology alone is not foolproof. Even sophisticated security systems rely on the human element.
+Others may put too much trust in modern security systems. They fail to realize that technology alone is not 100% foolproof and that most systems heavily rely on the human aspect.
 
 To provide a scope on how dangerous this can be, in 2017, Equifax suffered a data breach that impacted 147 million customers. You can read more about it <a href="https://www.breachsense.com/blog/equifax-data-breach/">here</a>.
 

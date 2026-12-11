@@ -288,7 +288,7 @@ Websites don't store passwords as they are because if there was a data breach, t
     style="width: 100%; max-width: 600px; height: auto; border-radius: 6px;"
     loading="lazy">
   <figcaption style="font-size: 0.85rem; color: var(--global-text-color-light); margin-top: 0.75rem;">
-    Figure 3. SHA256 Generator. Data source:<a href="https://tools.keycdn.com/sha256-online-generator">KeyCDN SHA256 Generator</a>
+    Figure 3. SHA256 Generator. Data source: <a href="https://tools.keycdn.com/sha256-online-generator">KeyCDN SHA256 Generator</a>
   </figcaption>
 </figure>
 

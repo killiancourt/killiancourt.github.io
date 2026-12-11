@@ -70,9 +70,7 @@ Modern password storage systems should also use unique salts and specialized pas
 <div style="text-align: center; font-style: italic; font-size: 1.15rem; line-height: 1.8; max-width: 700px; margin: 2rem auto;">
 
   <p>
-    A study by Kaspersky found that 59% of the passwords
-    in its analyzed dataset could be cracked in under
-    an hour using modern computing hardware.
+    59% of passwords are crackable in under an hour. That means in a room with 10 people, 6 out of those 10 would have their data compromised – and all it takes is a modern computing hardware and a bit of know-how.
   </p>
 
   <p style="font-size: 0.95rem;">

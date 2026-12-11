@@ -345,9 +345,9 @@ Strong password practices include:
 
 Examples of a “strong” password
 
- - #S3cur!TyR0cks#
- - MdBe3c&4afden!
- - MyBentleyDr3@ms* 
+ - **#S3cur!TyR0cks#**
+ - **MdBe3c&4afden!**
+ - **MyBentleyDr3@ms*** 
 
 Other best practices include:
 

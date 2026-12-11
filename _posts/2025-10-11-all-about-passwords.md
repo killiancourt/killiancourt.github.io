@@ -271,7 +271,7 @@ AI-generated voices introduce another challenge by making impersonation increasi
 
 Password reset mechanisms are designed to help legitimate users regain access to their accounts.
 
-However, weaknesses in identity verification can allow these mechanisms to be abused.
+However, weaknesses in identity verification can allow these mechanisms to be abused. For example, threat actors can take advantage of the design weakness to request a password reset and create their own password for the user's account.
 
 This illustrates why account recovery procedures must be treated as an important part of authentication security rather than simply a convenience feature.
 

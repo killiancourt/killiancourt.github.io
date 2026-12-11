@@ -164,19 +164,19 @@ Where:
 - $C$ is the number of available characters.
 - $L$ is the password length.
 
-Assuming an alphanumeric character set contains 64 possible characters with both numbers (0-9) and letters (A-Z, a-z), the number of combinations increases exponentially with password length. 
+Assuming an alphanumeric character set contains 62 possible characters, including numbers (0–9), uppercase letters (A–Z), and lowercase letters (a–z), the number of possible password combinations increases exponentially with password length.
 
-| Password Length | Calculation | Possible Combinations |
-| ---: | --- | ---: |
-| 4 | 64^4 | 16,777,216 |
-| 5 | 64^5 | 1,073,741,824 |
-| 6 | 64^6 | 68,719,476,736 |
-| 7 | 64^7 | 4,398,046,511,104 |
-| 8 | 64^8 | 281,474,976,710,656 |
-| 9 | 64^9 | 18,014,398,509,481,984 |
-| 10 | 64^10 | 1,152,921,504,606,846,976 |
+| Password Length | Example | Calculation | Possible Combinations |
+|---:|:---|:---:|---:|
+| 4 | `Pas1` | 62⁴ | 14,776,336 |
+| 5 | `J4sOn` | 62⁵ | 916,132,832 |
+| 6 | `Io39ce` | 62⁶ | 56,800,235,584 |
+| 7 | `Uc333xZ` | 62⁷ | 3,521,614,606,208 |
+| 8 | `Yn8xw316` | 62⁸ | 218,340,105,584,896 |
+| 9 | `u82nv3ypp` | 62⁹ | 13,537,086,546,263,552 |
+| 10 | `i83CH1d47s` | 62¹⁰ | 839,299,365,868,340,224 |
 
-Each additional character multiplies the number of possible combinations by 64. This demonstrates why password length is such an important factor in password security.
+As shown in the table, adding just one more character increases the number of possible password combinations by a factor of 62. This demonstrates why password length plays such an important role in defending against brute-force attacks.
 
 However, the actual time required to crack a password also depends on the hashing algorithm, available hardware, and whether the password was generated randomly.
 

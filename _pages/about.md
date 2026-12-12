@@ -6,7 +6,7 @@ subtitle: '<span style="color: var(--global-theme-color);">Exploring cybersecuri
 
 profile:
   align: right
-  image: Ethan_2026.jpeg
+  image: Ethan_2026-1.jpeg
   image_circular: false # crops the image to make it circular
 
 selected_papers: false # includes a list of papers marked as "selected={true}"

@@ -1,0 +1,108 @@
+#ew-resources {
+  --ew-accent: var(--global-theme-color, #b509ac);
+  --ew-paper: var(--global-bg-color, #fff);
+  --ew-ink: var(--global-text-color, #19191b);
+  --ew-secondary: color-mix(in srgb, var(--ew-ink) 69%, var(--ew-paper));
+  --ew-line: color-mix(in srgb, var(--ew-ink) 15%, var(--ew-paper));
+  --ew-tint: color-mix(in srgb, var(--ew-ink) 5%, var(--ew-paper));
+  color: var(--ew-ink);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0 0 2rem;
+}
+#ew-resources * { box-sizing: border-box; }
+#ew-resources [hidden] { display: none !important; }
+#ew-resources p { color: inherit; font-weight: inherit; line-height: inherit; font-size: inherit; margin: 0; }
+#ew-resources .ew-find { display: block; position: relative; margin: 0; }
+#ew-resources .ew-find svg {
+  position: absolute; top: calc(50% - 10px); left: 1rem;
+  pointer-events: none; color: var(--ew-secondary);
+}
+#ew-resources .ew-find:focus-within svg { color: var(--ew-accent); }
+#ew-resources input {
+  display: block; margin: 0; padding: .65rem 1rem .65rem 2.85rem;
+  width: 100%; height: 46px; font: inherit; color: var(--ew-ink);
+  background: var(--ew-paper); border-radius: 24px; border: 1px solid var(--ew-line);
+}
+#ew-resources input::placeholder { color: var(--ew-secondary); opacity: 1; }
+#ew-resources .ew-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+#ew-resources button {
+  display: inline-flex; align-items: center; justify-content: center;
+  appearance: none; background: transparent; cursor: pointer; margin: 0;
+  font: inherit; font-size: .93rem; font-weight: 500; color: var(--ew-secondary);
+  border: 1px solid var(--ew-line); min-height: 36px; padding: .28rem 1rem; border-radius: 24px;
+}
+#ew-resources button:hover { border-color: var(--ew-accent); color: var(--ew-accent); }
+#ew-resources button[aria-pressed="true"] { color: var(--ew-paper); background: var(--ew-accent); border-color: var(--ew-accent); }
+#ew-resources :focus-visible { outline: 2px solid var(--ew-accent); outline-offset: 3px; }
+#ew-resources .ew-status { font-size: .9rem; color: var(--ew-secondary); }
+#ew-resources .ew-group { margin-top: 1.55rem; }
+#ew-resources .ew-controls + .ew-group { margin-top: 1.1rem; }
+#ew-resources h2, #ew-resources h3 {
+  font-family: inherit; color: var(--ew-ink); font-weight: 500; letter-spacing: -.012em;
+  line-height: 1.3; padding: 0; text-transform: none; border: 0;
+}
+#ew-resources h2 { font-size: 1.23rem; margin: 0 0 .7rem; }
+#ew-resources .ew-tile {
+  display: block; position: relative; margin: 0; padding: 1.05rem 1.2rem;
+  border: 1px solid var(--ew-line); background: var(--ew-paper); border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+#ew-resources .ew-tile + .ew-tile { margin-top: .8rem; }
+#ew-resources .ew-tile:hover, #ew-resources .ew-tile:focus-within {
+  border-color: color-mix(in srgb, var(--ew-accent) 62%, var(--ew-paper));
+}
+#ew-resources .ew-heading { display: flex; align-items: center; gap: .85rem; padding-right: 1.8rem; }
+#ew-resources .ew-logo {
+  width: 36px; height: 36px; flex: 0 0 36px; margin: 0; padding: 2px;
+  border: 0; object-fit: contain; background: #fff; border-radius: 7px; box-shadow: none;
+}
+#ew-resources h3 { font-size: 1.14rem; margin: 0; }
+#ew-resources .ew-primary { color: inherit; text-decoration: none; font-weight: inherit; }
+#ew-resources .ew-primary::after { position: absolute; content: ""; inset: 0; z-index: 1; border-radius: 10px; }
+#ew-resources .ew-primary svg { position: absolute; top: 1.65rem; right: 1.2rem; color: var(--ew-accent); }
+#ew-resources .ew-primary:hover, #ew-resources .ew-primary:focus-visible { color: var(--ew-accent); }
+#ew-resources .ew-primary:focus-visible { outline: none; }
+#ew-resources .ew-primary:focus-visible::after { outline: 2px solid var(--ew-accent); outline-offset: 2px; }
+#ew-resources .ew-domain { color: var(--ew-secondary); font-size: .87rem; }
+#ew-resources .ew-summary { margin-top: .65rem; font-size: .97rem; }
+#ew-resources .ew-details { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; margin-top: .8rem; color: var(--ew-secondary); }
+#ew-resources .ew-details:empty { display: none; }
+#ew-resources .ew-details ul { display: flex; list-style: none; gap: .4rem; flex-wrap: wrap; margin: 0; padding: 0; }
+#ew-resources .ew-details li {
+  background: var(--ew-tint); color: inherit; font-size: .8rem; font-weight: 400;
+  padding: .15rem .52rem; margin: 0; border-radius: 5px; line-height: 1.52;
+}
+#ew-resources .ew-details > span { margin-left: auto; font-size: .86rem; }
+#ew-resources .ew-note {
+  margin: .7rem 0 0; border-left: 2px solid var(--ew-accent); padding: .1rem 0 .1rem .85rem;
+  color: var(--ew-secondary); font-size: .92rem;
+}
+#ew-resources .ew-note strong { font-weight: 500; color: var(--ew-ink); margin-right: .35rem; }
+#ew-resources .ew-note a { position: relative; z-index: 2; display: inline-block; font-weight: 500; color: var(--ew-accent); margin-top: .18rem; }
+#ew-resources .ew-note a:hover { text-decoration: underline; }
+#ew-resources .ew-empty { padding: 2.8rem 0; text-align: center; }
+#ew-resources .ew-empty button { margin-top: .8rem; color: var(--ew-accent); }
+#ew-resources .ew-footnote { border-top: 1px solid var(--ew-line); margin-top: 2rem; padding-top: 1rem; font-size: .88rem; color: var(--ew-secondary); }
+#ew-resources .ew-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 600px) {
+  #ew-resources .ew-tile { padding: .95rem; }
+  #ew-resources .ew-primary svg { top: 1.2rem; right: .9rem; }
+  #ew-resources .ew-heading { gap: .65rem; }
+  #ew-resources h3 { font-size: 1.06rem; }
+  #ew-resources h2 { font-size: 1.13rem; }
+  #ew-resources .ew-filters { gap: .42rem; }
+  #ew-resources button { font-size: .88rem; min-height: 40px; padding-inline: .8rem; }
+  #ew-resources .ew-details > span { margin-left: 0; width: 100%; }
+}
+/* Keep the five visible links on one line above al-folio's mobile breakpoint. */
+@media (min-width: 576px) and (max-width: 680px) {
+  #navbar.navbar { padding-inline: .4rem; }
+  #navbar .navbar-nav .nav-link { padding-inline: .3rem; font-size: .91rem; }
+  #navbar .navbar-brand { margin-right: .4rem; }
+}
+@media (max-width: 465px) {
+  #ew-resources .ew-filters { display: grid; grid-template-columns: 1fr 1.25fr; }
+  #ew-resources .ew-filters button { padding-inline: .45rem; overflow-wrap: anywhere; }
+}

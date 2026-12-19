@@ -1,0 +1,39 @@
+<article class="ew-tile" data-keywords="{{ resource.keywords | escape }}">
+  <div class="ew-heading">
+    {% if resource.logo %}
+      <img class="ew-logo" width="36" height="36" alt="" src="{{ resource.logo | prepend: '/assets/img/resources/' | relative_url | escape }}">
+    {% else %}
+      <span class="ew-logo ew-initial" aria-hidden="true">{{ resource.name | slice: 0 | upcase | escape }}</span>
+    {% endif %}
+    <div>
+      <h3>
+        <a class="ew-primary" href="{{ resource.url | escape }}" target="_blank" rel="noopener noreferrer">
+          {{ resource.name | escape }}<span class="ew-sr"> (opens in a new tab)</span>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 4h7v7m0-7L10 14M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path>
+          </svg>
+        </a>
+      </h3>
+      <p class="ew-domain">{{ resource.url | split: '//' | last | split: '/' | first | escape }}</p>
+    </div>
+  </div>
+  <p class="ew-summary">{{ resource.description | escape }}</p>
+  {% if resource.note or resource.related %}
+    <div class="ew-note">
+      {% if resource.note %}<p><strong>Why I recommend it</strong> {{ resource.note | escape }}</p>{% endif %}
+      {% if resource.related %}
+        <a href="{{ resource.related.path | relative_url | escape }}">Read {{ resource.related.title | escape }} <span aria-hidden="true">→</span></a>
+      {% endif %}
+    </div>
+  {% endif %}
+  <div class="ew-details">
+    {% if resource.tags.size > 0 %}
+      <ul aria-label="Topics">
+        {% for tag in resource.tags %}<li>{{ tag | escape }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+    {% if resource.kind or resource.price %}
+      <span>{{ resource.kind | escape }}{% if resource.kind and resource.price %} · {% endif %}{{ resource.price | escape }}</span>
+    {% endif %}
+  </div>
+</article>

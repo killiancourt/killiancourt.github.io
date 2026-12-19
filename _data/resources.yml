@@ -1,0 +1,41 @@
+# Duplicate an item to add a link. Duplicate a group for a new category.
+# logo, tags, price, kind, keywords, note and related are optional.
+- category: Password & Account Security
+  filter: Password Security
+  items:
+    - name: Have I Been Pwned
+      url: https://haveibeenpwned.com/
+      logo: hibp.svg
+      description: Check whether your email address appears in a known data breach and see what information was exposed.
+      tags: [Data breaches, Password security, Privacy]
+      kind: Online tool
+      price: Free
+      keywords: hibp accounts credentials leaks
+
+- category: Phishing & Social Engineering
+  filter: Phishing
+  items:
+    - name: Google Phishing Quiz
+      url: https://phishingquiz.withgoogle.com/
+      logo: google.svg
+      description: Can you spot a fake email? Inspect the sender and links in each example, then see which clues you missed.
+      tags: [Phishing, Security awareness]
+      kind: Interactive quiz
+      price: Free
+      keywords: jigsaw scam fraud social engineering
+
+- category: Cryptography & Hashing
+  filter: Cryptography
+  items:
+    - name: KeyCDN SHA-256 Generator
+      url: https://tools.keycdn.com/sha256-online-generator
+      logo: keycdn.svg
+      description: Generate a SHA-256 hash from a short piece of text.
+      tags: [SHA-256, Cryptography, Hashing]
+      kind: Online tool
+      price: Free
+      keywords: checksum digest integrity sha256
+      note: Try “hello” and “Hello” side by side. I like seeing how much the hash changes when I capitalize just one letter.
+      related:
+        title: All About Passwords
+        path: /blog/2026/all-about-passwords/

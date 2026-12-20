@@ -31,7 +31,7 @@ host: "NextGen Cyber Club"
 
 ## About the Guest
 
-Professor Yuan Tian is an internationally renowned scholar in the field of computer security and privacy protection. She has long been dedicated to research in frontier areas such as cybersecurity, system security, data privacy, and AI security. Her research has been published in multiple top-tier international academic conferences, and she has received numerous prestigious research awards.
+**Yuan Tian** is an associate professor of Electrical and Computer Engineering, Computer Science and the Institute of Law, Technology, and Public Policy at University of California, Los Angeles. Her research interests involve security and privacy and its interactions with computer systems, machine learning, and human-computer interaction. Her current research focuses on developing new technologies for protecting user privacy, particularly in the areas of the Internet of Things and machine learning. Professor Tian received her PhD degree in Computer Science from Carnegie Mellon University in 2017.
 
 ## About the Conversation
 

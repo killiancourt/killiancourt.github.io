@@ -34,9 +34,9 @@ host: "NextGen Cyber Club"
 
 ## About the Guest
 
-***Suresh Krishnan*** is a cybersecurity engineer who enjoys building practical solutions to emerging security problems. His recent work focuses on deepfake defense, exploring how AI and machine learning can help determine whether digital audio and video can be trusted. He is passionate about making complex cybersecurity concepts simple, practical, and engaing for the next generation. 
+**Suresh Krishnan** is a cybersecurity engineer who enjoys building practical solutions to emerging security problems. His recent work focuses on deepfake defense, exploring how AI and machine learning can help determine whether digital audio and video can be trusted. He is passionate about making complex cybersecurity concepts simple, practical, and engaing for the next generation. 
 
-***Sneha Rangari*** is a cybersecurity engineer specialzing in AI security and threat detection. She explores emerging threats like deepfakes and AI manipulation and enjoys inspiring young minds to discover the exciting world of cybersecurity. 
+**Sneha Rangari** is a cybersecurity engineer specialzing in AI security and threat detection. She explores emerging threats like deepfakes and AI manipulation and enjoys inspiring young minds to discover the exciting world of cybersecurity. 
 
 ## About the Conversation
 
